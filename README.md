@@ -59,7 +59,7 @@ tests/                    receipt parsing and split calculations
 
 ## Team
 
-Built by a team of three at Carnegie Mellon University as a 15-112 term project, April 2025.
+Built by a team of three at Carnegie Mellon University on April 2025.
 
 - **Preme:** receipt scanning, bill splitting, send/request logic, camera
 - **Stanley:** database layer, Gemini integration, contacts logic
