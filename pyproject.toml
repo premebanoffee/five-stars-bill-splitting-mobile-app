@@ -1,0 +1,29 @@
+[project]
+name = "bill-split"
+version = "0.1.0"
+description = "Peer-to-peer payments app that reads a receipt photo and splits the bill"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "flet[all]==0.27.6",
+  "pymongo>=4.0",
+  "google-genai",
+  "opencv-python",
+  "pillow",
+  "requests",
+  "fastapi<0.116",  # newer versions break flet 0.27.6 web mode
+  "python-dotenv",
+]
+
+[tool.flet]
+product = "Five Stars"
+
+[tool.flet.app]
+path = "src"
+
+[tool.uv]
+dev-dependencies = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

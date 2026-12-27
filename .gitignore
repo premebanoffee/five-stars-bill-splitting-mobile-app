@@ -1,0 +1,21 @@
+# secrets
+.env
+secrets.json
+
+# generated photos
+captures/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+build/
+
+# editors / OS
+.DS_Store
+.vscode/
+.idea/
+
+# archives
+*.zip
